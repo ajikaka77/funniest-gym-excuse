@@ -5,7 +5,7 @@ import os
 from pathlib import Path
 
 
-LINE = "I found one damp sock in my gym bag and had to quarantine the whole laundry ecosystem; the sock has since started a wellness newsletter."
+LINE = "I found one damp sock in my gym bag and quarantined the laundry; it now runs a wellness newsletter."
 
 
 def main():
